@@ -151,3 +151,27 @@
     - pkgsrc-users@netbsd.org
   categories:
     - devel
+- repo: vaur
+  srcname: gitnr
+  binname: gitnr
+  visiblename: gitnr
+  version: 0.3.1
+  origversion: 0.3.1-1
+  status: newest
+  summary: A CLI to generate .gitignore files using one or more templates
+  maintainers:
+    - kemelzaidan@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: gitnr-bin
+  binname: gitnr-bin
+  visiblename: gitnr-bin
+  version: 0.3.1
+  origversion: 0.3.1-1
+  status: newest
+  summary: A CLI to generate .gitignore files using one or more templates
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - MIT
